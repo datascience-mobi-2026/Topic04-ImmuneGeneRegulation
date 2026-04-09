@@ -30,7 +30,7 @@ Chromatin accessibility determines which regulatory regions are physically avail
 By **integrating ATAC-seq with RNA-seq**, researchers can directly link changes in chromatin accessibility to transcriptional output, providing mechanistic insight into gene regulation [(Yan et al., 2020)](#5). This paired approach has been applied across many biological contexts: identifying tumor-specific regulatory elements in cancer [(Corces et al., 2018)](#6), mapping lineage-specific enhancers during development [(Cusanovich et al., 2018)](#7), and characterizing immune cell activation and differentiation [(Yoshida et al., 2019](#8); [Calderon et al., 2019](#9)). By jointly analyzing open chromatin regions and gene expression profiles, researchers can reconstruct the regulatory networks that define and distinguish cell states.
 
 <div style="text-align: center">
-  <img src="Abstract.jpg" alt="Visual Abstract (from Yoshida et al. 2019)" width="60%" />
+  <img src="Abstract.png" alt="Visual Abstract (from Yoshida et al. 2019)" width="60%" />
   <p><b>Fig. 1.</b> Analyzing the interplay of cis-regulatory elements during mouse immune cell differentiation (Yoshida et al., 2019).</p>
 </div>
 
